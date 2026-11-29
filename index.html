@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kolora Studio - agence créative web et design à Abidjan.">
+  <title>Kolora Studio — Agence créative colorée</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="haut">
+    <div class="container nav">
+      <a href="#haut" class="logo"><span class="logo-dot"></span>Kolora<strong>Studio</strong></a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="menu" id="menu">
+        <a href="#services">Services</a>
+        <a href="#realisations">Réalisations</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#avis">Avis</a>
+        <a href="#contact" class="btn btn-small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="badge">🎨 Agence créative à Abidjan</span>
+          <h1>Donnez de la <span class="gradient-text">couleur</span> à votre présence en ligne</h1>
+          <p>Sites web, identités visuelles et applications sur mesure. Nous transformons vos idées en expériences vives, modernes et efficaces.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn">Démarrer un projet</a>
+            <a href="#realisations" class="btn btn-outline">Voir nos projets</a>
+          </div>
+          <ul class="stats">
+            <li><strong data-count="120">0</strong><span>Projets livrés</span></li>
+            <li><strong data-count="85">0</strong><span>Clients heureux</span></li>
+            <li><strong data-count="6">0</strong><span>Années d'expérience</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="card-float c1"><span>🚀</span><p>Lancement rapide</p></div>
+          <div class="card-float c2"><span>💡</span><p>Idées créatives</p></div>
+          <div class="card-float c3"><span>📱</span><p>100% responsive</p></div>
+          <div class="circle"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag tag-pink">Nos services</span>
+          <h2>Tout pour briller sur le web</h2>
+          <p>Une équipe complète au service de votre marque, de la conception à la mise en ligne.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card service s-violet reveal">
+            <div class="icon">🖥️</div>
+            <h3>Création de sites web</h3>
+            <p>Sites vitrines, e-commerce et plateformes rapides, sécurisés et optimisés pour le référencement.</p>
+          </article>
+          <article class="card service s-orange reveal">
+            <div class="icon">🎯</div>
+            <h3>Identité visuelle</h3>
+            <p>Logo, charte graphique et supports de communication qui marquent les esprits.</p>
+          </article>
+          <article class="card service s-green reveal">
+            <div class="icon">📲</div>
+            <h3>Applications web</h3>
+            <p>Outils de gestion sur mesure : stocks, clients, facturation, tableaux de bord.</p>
+          </article>
+          <article class="card service s-blue reveal">
+            <div class="icon">📈</div>
+            <h3>Marketing digital</h3>
+            <p>Réseaux sociaux, publicité en ligne et campagnes pour attirer de nouveaux clients.</p>
+          </article>
+          <article class="card service s-pink reveal">
+            <div class="icon">📸</div>
+            <h3>Photo &amp; vidéo</h3>
+            <p>Contenus visuels professionnels pour vos produits, vos événements et votre marque.</p>
+          </article>
+          <article class="card service s-yellow reveal">
+            <div class="icon">🛠️</div>
+            <h3>Maintenance</h3>
+            <p>Mises à jour, sauvegardes et assistance continue pour un site toujours performant.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REALISATIONS -->
+    <section class="section section-alt" id="realisations">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag tag-blue">Réalisations</span>
+          <h2>Quelques projets récents</h2>
+          <p>Filtrez par catégorie pour découvrir notre travail.</p>
+        </div>
+        <div class="filtres reveal" id="filtres">
+          <button class="filtre actif" data-filtre="tous">Tous</button>
+          <button class="filtre" data-filtre="web">Web</button>
+          <button class="filtre" data-filtre="design">Design</button>
+          <button class="filtre" data-filtre="app">Applications</button>
+        </div>
+        <div class="grid grid-3" id="projets">
+          <article class="projet" data-cat="web">
+            <div class="projet-img g1">🛍️</div>
+            <div class="projet-info"><h3>Boutique Wax &amp; Style</h3><p>Site e-commerce de mode africaine</p></div>
+          </article>
+          <article class="projet" data-cat="app">
+            <div class="projet-img g2">📦</div>
+            <div class="projet-info"><h3>StockPro</h3><p>Gestion de stock pour commerçants</p></div>
+          </article>
+          <article class="projet" data-cat="design">
+            <div class="projet-img g3">🥭</div>
+            <div class="projet-info"><h3>Mango Juice</h3><p>Identité visuelle et packaging</p></div>
+          </article>
+          <article class="projet" data-cat="web">
+            <div class="projet-img g4">🏨</div>
+            <div class="projet-info"><h3>Hôtel Lagune</h3><p>Site de réservation en ligne</p></div>
+          </article>
+          <article class="projet" data-cat="app">
+            <div class="projet-img g5">🚗</div>
+            <div class="projet-info"><h3>Parc Auto</h3><p>Suivi de flotte de véhicules</p></div>
+          </article>
+          <article class="projet" data-cat="design">
+            <div class="projet-img g6">☕</div>
+            <div class="projet-info"><h3>Café Cacao</h3><p>Logo et charte graphique</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TARIFS -->
+    <section class="section" id="tarifs">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag tag-green">Tarifs</span>
+          <h2>Des formules simples et claires</h2>
+          <p>Prix en francs CFA, sans surprise.</p>
+        </div>
+        <div class="grid grid-3 pricing">
+          <article class="card prix reveal">
+            <h3>Essentiel</h3>
+            <p class="montant">150 000 <small>FCFA</small></p>
+            <ul>
+              <li>Site vitrine 3 pages</li>
+              <li>Design responsive</li>
+              <li>Hébergement 1 an offert</li>
+              <li>Formulaire de contact</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Choisir</a>
+          </article>
+          <article class="card prix vedette reveal">
+            <span class="ruban">Populaire</span>
+            <h3>Business</h3>
+            <p class="montant">350 000 <small>FCFA</small></p>
+            <ul>
+              <li>Site jusqu'à 8 pages</li>
+              <li>Identité visuelle incluse</li>
+              <li>SEO de base</li>
+              <li>Maintenance 3 mois</li>
+            </ul>
+            <a href="#contact" class="btn">Choisir</a>
+          </article>
+          <article class="card prix reveal">
+            <h3>Premium</h3>
+            <p class="montant">750 000 <small>FCFA</small></p>
+            <ul>
+              <li>Application web sur mesure</li>
+              <li>Espace administrateur</li>
+              <li>Base de données MySQL</li>
+              <li>Support prioritaire 12 mois</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Choisir</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVIS -->
+    <section class="section section-alt" id="avis">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag tag-orange">Témoignages</span>
+          <h2>Ils nous font confiance</h2>
+        </div>
+        <div class="grid grid-3">
+          <blockquote class="card avis reveal">
+            <p>« Notre boutique en ligne a doublé ses ventes en deux mois. Équipe réactive et très professionnelle. »</p>
+            <footer><span class="avatar a1">AK</span><div><strong>Aminata Koné</strong><small>Gérante, Wax &amp; Style</small></div></footer>
+          </blockquote>
+          <blockquote class="card avis reveal">
+            <p>« L'application de stock nous fait gagner des heures chaque semaine. Simple et efficace. »</p>
+            <footer><span class="avatar a2">YT</span><div><strong>Yao Traoré</strong><small>Commerçant, Treichville</small></div></footer>
+          </blockquote>
+          <blockquote class="card avis reveal">
+            <p>« Un logo magnifique et une charte vraiment cohérente. Je recommande à 100 %. »</p>
+            <footer><span class="avatar a3">FB</span><div><strong>Fatou Bamba</strong><small>Fondatrice, Mango Juice</small></div></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="tag tag-violet">Contact</span>
+          <h2>Parlons de votre projet</h2>
+          <p>Remplissez le formulaire, nous vous répondons sous 24 heures.</p>
+          <ul class="infos">
+            <li>📍 Cocody, Abidjan, Côte d'Ivoire</li>
+            <li>📞 +225 07 00 00 00 00</li>
+            <li>✉️ contact@kolora.studio</li>
+          </ul>
+        </div>
+        <form class="card form reveal" id="formulaire" novalidate>
+          <label for="nom">Nom complet</label>
+          <input type="text" id="nom" name="nom" placeholder="Ex : Kouassi Marie" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="vous@exemple.com" required>
+          <label for="sujet">Type de projet</label>
+          <select id="sujet" name="sujet">
+            <option>Site web</option>
+            <option>Identité visuelle</option>
+            <option>Application web</option>
+            <option>Marketing digital</option>
+          </select>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Décrivez votre projet..." required></textarea>
+          <button type="submit" class="btn">Envoyer le message</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <a href="#haut" class="logo"><span class="logo-dot"></span>Kolora<strong>Studio</strong></a>
+      <p>© <span id="annee"></span> Kolora Studio. Tous droits réservés.</p>
+      <a href="#haut" class="retour">↑ Haut de page</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
